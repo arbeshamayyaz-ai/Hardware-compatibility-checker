@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "USB Type-A",
+        "category": "USB",
+        "purpose": "Data Transfer and Power",
+        "connector": "USB Type-A",
+        "data_transfer": "Supported; speed depends on USB version",
+        "video_support": "Not standard",
+        "power_delivery": "Standard USB power; no USB-C PD"
+    },
+    {
+        "id": 2,
+        "name": "USB Type-C",
+        "category": "USB",
+        "purpose": "Data Transfer, Power and Video",
+        "connector": "USB Type-C",
+        "data_transfer": "Depends on cable and device",
+        "video_support": "Depends on DisplayPort Alt Mode or supported video mode",
+        "power_delivery": "Depends on USB Power Delivery support"
+    },
+    {
+        "id": 3,
+        "name": "HDMI",
+        "category": "Video",
+        "purpose": "Audio and Video",
+        "connector": "HDMI",
+        "data_transfer": "Not general-purpose data transfer",
+        "video_support": "Supported",
+        "power_delivery": "Not standard"
+    },
+    {
+        "id": 4,
+        "name": "DisplayPort",
+        "category": "Video",
+        "purpose": "Audio and Video",
+        "connector": "DisplayPort",
+        "data_transfer": "Not general-purpose data transfer",
+        "video_support": "Supported",
+        "power_delivery": "Not standard"
+    },
+    {
+        "id": 5,
+        "name": "VGA",
+        "category": "Video",
+        "purpose": "Analog Video",
+        "connector": "VGA",
+        "data_transfer": "Not supported",
+        "video_support": "Analog video supported",
+        "power_delivery": "Not standard"
+    },
+    {
+        "id": 6,
+        "name": "Ethernet RJ45",
+        "category": "Network",
+        "purpose": "Network Connection",
+        "connector": "RJ45",
+        "data_transfer": "Network data supported",
+        "video_support": "Not standard",
+        "power_delivery": "PoE only with supported equipment"
+    },
+    {
+        "id": 7,
+        "name": "3.5mm Audio",
+        "category": "Audio",
+        "purpose": "Audio Connection",
+        "connector": "3.5mm",
+        "data_transfer": "Audio signal",
+        "video_support": "Not supported",
+        "power_delivery": "Not standard"
+    }
+]
